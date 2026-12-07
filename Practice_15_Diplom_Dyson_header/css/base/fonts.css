@@ -1,0 +1,83 @@
+@font-face {
+  font-family: "Open Sans";
+  src:
+    local("OpenSans-Light"),
+    local("OpenSans Light"),
+    local("OpenSansLight"),
+    url("../../fonts/OpenSans-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src:
+    local("OpenSans-Regular"),
+    local("OpenSans Regular"),
+    local("OpenSansRegular"),
+    url("../../fonts/OpenSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src:
+    local("OpenSans-Medium"),
+    local("OpenSans Medium"),
+    local("OpenSansMedium"),
+    url("../../fonts/OpenSans-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src:
+    local("OpenSans-SemiBold"),
+    local("OpenSans SemiBold"),
+    local("OpenSansSemiBold"),
+    url("../../fonts/OpenSans-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Open Sans";
+  src:
+    local("OpenSans-Bold"),
+    local("OpenSans Bold"),
+    local("OpenSansBold"),
+    url("../../fonts/OpenSans-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NAMU";
+  src:
+    local("NAMU-1850"),
+    local("NAMU 1850"),
+    local("NAMU1850"),
+    url("../../fonts/NAMU-1850.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NAMU";
+  src:
+    local("NAMU Pro"),
+    local("NAMU-Pro"),
+    local("NAMUPro"),
+    url("../../fonts/NAMU-Pro.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}

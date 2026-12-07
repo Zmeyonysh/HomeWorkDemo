@@ -1,0 +1,35 @@
+.page__body {
+  min-width: 375px; /* for adaptive */
+  background-color: var(--color-text-muted);
+}
+
+/* Блокировка прокрутки страницы при открытом меню */
+.page__body--no-scroll {
+  overflow: hidden;
+}
+
+.container {
+  max-width: calc(var(--container-width) + var(--container-padding) * 2);
+  padding-inline: var(--container-padding);
+  margin-inline: auto; /* или можно писать "margin: 0 auto;" */
+}
+
+/* .page {
+  font-family: var(--font-family);
+  font-weight: 400;
+  color: var(--main-color);
+}
+
+
+
+/*.page__body--no-scroll {
+  overflow-y: hidden;
+}
+
+*/
+
+/*a:focus-visible,
+button:focus-visible {
+  outline: 1px solid var(--accent-color);
+  offset: 2px;
+}*/

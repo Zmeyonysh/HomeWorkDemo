@@ -1,0 +1,38 @@
+:root {
+  /* font-family */
+  --font-family: "Open Sans", sans-serif;
+  --second-family: "NAMU", sans-serif;
+
+  /* Основные цвета (Core palette) */
+  --color-accent: #c5358c; /* Magenta — кнопки действий, ховеры, активные элементы */
+  --color-dark: #111111; /* Near-black — заголовки, основной текст, тёмные кнопки и шапка */
+  --color-light: #ffffff; /* White — основной фон страницы и белый текст на тёмном фоне */
+
+  /* Дополнительные и фоновые цвета (Supporting neutrals) */
+  --color-black: #000000; /* Black — второстепенный тёмный текст в некоторых секциях */
+  --color-bg-secondary: #f8f8f8; /* Off-white — светло-серый фон блоков и карточек */
+  --color-text-muted: #909090; /* Mid gray — даты отзывов и новостей, неактивные подписи */
+  --color-placeholder: #ababab; /* Light gray — плейсхолдеры в инпутах и мелкие детали */
+  --color-border: #ababab 50%; /* Divider gray (#ABABAB 50%) — линии-разделители в FAQ */
+
+  /* Статусы наличия (Availability) */
+  --color-in-stock: #68ae5c; /* In stock — индикатор «В наличии» */
+  --color-out-of-stock: #dc5b5b; /* Out of stock — индикатор «Нет в наличии» */
+
+  /*container*/
+  --container-width: 1360px;
+  --container-padding: 15px; /* безопасный отступ для мобильных и планшетов */
+
+  /* transitions */
+  --transition-time: 0.3s;
+}
+
+/* --container-width: 1240px;
+  --container-padding: 15px; */
+
+/* layers */
+/* --layer-negative: -1;
+  --layer-1: 1;
+  --layer-2: 2;
+  --layer-3: 3;
+}  */
