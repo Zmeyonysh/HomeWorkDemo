@@ -1,0 +1,69 @@
+:root {
+  /* font-family */
+  --font-family: "Gotham Pro", sans-serif; /* загружены */
+  --second-family: "Latin CT", sans-serif;
+  --third-family: "Roboto", sans-serif;
+  --font3: "Bahnschrift", sans-serif;
+
+  /* это шрифты ч кнопки "Войти" на главной!!! нужно что-то решать с шрифтами!!!
+   :root {
+  --font-family: "Gotham Pro", sans-serif;
+  --second-family: "Inter", sans-serif;
+  --third-family: "Latin CT", sans-serif;
+  --font3: "Roboto", sans-serif;
+  --font4: "Bahnschrift", sans-serif; */
+
+  /* 01 / BRAND GRADIENTS & EFFECTS */
+  --gradient-copper-action: linear-gradient(
+    87.05deg,
+    #dc6b30 17.98%,
+    #e4864f 49.63%,
+    #ffbe82 72.68%,
+    #e49031 93%
+  );
+  --shadow-copper-action:
+    inset 0 -4px 0 0 #8f4119, 0 3px 49px -3px rgba(226, 128, 72, 0.76);
+
+  --gradient-warm-outline: linear-gradient(90deg, #ffb924 0%, #ffb017 100%);
+  --gradient-green-glow: linear-gradient(90deg, #9bc289 0%, #8edfb6 100%);
+
+  /* Опорные цвета бренда (для обводок, фокуса и акцентов) */
+  --color-copper-base: #dc6b30; /*  Фон страницы */
+  --color-copper-light: #ffbe82;
+  --color-warm-gold: #ffb924;
+
+  /* 02 / SURFACES & DARK NEUTRALS (Landing page) */
+  --color-page-base: #0e0e12;
+  --color-card-fill: #18181c;
+  --color-panel-fill: #202020;
+  --color-chip-fill: #262626;
+  --color-text-supporting: #eae8e9; /* Второстепенный текст и подписи */
+  --color-text-primary: #ffffff; /* Главные заголовки и текст */
+
+  /* 03 / SIGNALS & ACCENT COLORS */
+  --color-positive-returns: #4bd37b;
+  --color-supporting-green: #62ba7f;
+  --color-dashboard-red: #e53223;
+
+  /* 04 / ACCOUNT & DASHBOARD PALETTE */
+  --color-workspace: #efefef;
+  --color-panel-gray: #c4c4c4;
+  --color-inset-gray: #b5b5b5;
+  --color-navigation-rail: #050607;
+  --color-muted-mint: #62a19a;
+  --color-light-mint: #63debb;
+
+  /* transitions */
+  --transition-time: 0.3s;
+
+  /*container*/
+  --container-width: 1570px;
+  --container-padding: 15px;
+}
+
+/* layers */
+/* --layer-negative: -1;
+  --layer-1: 1;
+  --layer-2: 2;
+  --layer-3: 3;
+}  */

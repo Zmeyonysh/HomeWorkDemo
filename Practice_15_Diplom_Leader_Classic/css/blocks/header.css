@@ -1,0 +1,414 @@
+.header__container {
+  display: flex;
+  align-items: center;
+  padding-block: 30px;
+}
+
+.header__burger {
+  display: none;
+}
+
+.header__left {
+  display: flex;
+  justify-content: flex-start;
+  gap: 42px;
+  margin-right: 72px;
+}
+
+.header__logo-img {
+  transform: translateY(-6px);
+  transition: scale var(--transition-time);
+}
+
+.header__logo-img:active {
+  scale: 0.97;
+}
+
+.lang-switcher {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.lang-switcher__btn {
+  display: flex;
+  align-items: center;
+  color: var(--color-text-primary);
+}
+
+.lang-switcher__img-flag {
+  margin-right: 6px;
+}
+
+.lang-switcher__text,
+.header-nav__link,
+.header__actions-btn--enter {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 18px;
+}
+
+.lang-switcher__list-lang {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  opacity: 0;
+  visibility: hidden;
+  background-color: var(--color-card-fill);
+  border: 1px solid #ffffff1a;
+  border-radius: 10px;
+  padding: 8px 0;
+  min-width: 90px;
+  z-index: 10;
+  transform: translateY(-6px);
+  transition:
+    opacity var(--transition-time),
+    visibility var(--transition-time),
+    transform var(--transition-time);
+}
+
+.lang-switcher__link {
+  display: block;
+  padding: 8px 16px;
+  color: var(--color-text-primary);
+  font-size: 16px;
+  transition:
+    color var(--transition-time),
+    background-color var(--transition-time);
+}
+
+@media (any-hover: hover) {
+  .lang-switcher__link:hover {
+    color: var(--color-warm-gold);
+    background-color: var(--color-panel-fill);
+  }
+}
+
+.lang-switcher__link:focus-visible {
+  color: var(--color-warm-gold);
+  background-color: var(--color-panel-fill);
+}
+
+.lang-switcher--open .lang-switcher__list-lang {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.lang-switcher__arrow-down {
+  margin-left: 3px;
+  transition: transform var(--transition-time);
+}
+
+.lang-switcher--open .lang-switcher__arrow-down {
+  transform: rotate(180deg);
+}
+
+.header-nav__list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 95px;
+}
+
+.header-nav__link {
+  position: relative;
+  display: inline-block;
+  color: var(--color-text-primary);
+  z-index: 1;
+  transition: scale var(--transition-time);
+}
+
+.header-nav__link::before {
+  content: attr(data-text);
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  color: #e7aa19;
+  -webkit-text-fill-color: #e7aa19;
+  filter: blur(4px);
+  pointer-events: none;
+  opacity: 0;
+  transition:
+    opacity var(--transition-time),
+    scale var(--transition-time);
+}
+
+@media (any-hover: hover) {
+  .header-nav__link:hover::before,
+  .header-nav__link:hover::after {
+    opacity: 1;
+  }
+}
+
+.header-nav__link:focus-visible::before {
+  opacity: 1;
+}
+
+.header-nav__link:active {
+  scale: 0.97;
+}
+
+.header-nav__link::after {
+  content: "";
+  position: absolute;
+  top: 0px;
+  left: 105%;
+  background-image: url(../../icons/star-hover-icon.png);
+  width: 18px;
+  height: 18px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--transition-time);
+}
+
+@media (any-hover: hover) {
+  .header-nav__link:hover {
+    background: radial-gradient(
+        112.45% 3992.22% at 8.04% 17.65%,
+        #e7aa19 0%,
+        #cb6d9c 100%
+      )
+      /* Радиальный градиент в Figma повернут на 35.13deg; обычный CSS radial-gradient() не поддерживает поворот  - параметр взят из Figma*/;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+.header-nav__link:focus-visible {
+  background: radial-gradient(
+      112.45% 3992.22% at 8.04% 17.65%,
+      #e7aa19 0%,
+      #cb6d9c 100%
+    )
+    /* Радиальный градиент в Figma повернут на 35.13deg; обычный CSS radial-gradient() не поддерживает поворот  - параметр взят из Figma*/;
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.header-nav__link:focus-visible::after {
+  opacity: 1;
+}
+
+.header__actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+  margin-left: auto;
+}
+
+.header__actions-btn {
+  color: var(--color-text-primary);
+  text-align: center;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header__actions-btn:focus-visible {
+  outline: 1px solid var(--color-warm-gold);
+  outline-offset: 4px;
+}
+
+.header__actions-btn--enter {
+  border: 1px solid transparent;
+  background:
+    linear-gradient(var(--color-page-base), var(--color-page-base)) padding-box,
+    var(--gradient-copper-action) border-box;
+  padding: 21px 28px;
+  transition: scale var(--transition-time);
+}
+
+@media (any-hover: hover) {
+  .header__actions-btn--enter:hover {
+    background:
+      linear-gradient(var(--color-panel-fill), var(--color-panel-fill))
+        padding-box,
+      var(--gradient-warm-outline) border-box;
+  }
+}
+
+.header__actions-btn--enter:focus-visible {
+  background:
+    linear-gradient(var(--color-panel-fill), var(--color-panel-fill))
+      padding-box,
+    var(--gradient-warm-outline) border-box;
+}
+
+.header__actions-btn--openaccount {
+  font-family: var(--font-family);
+  font-weight: 700;
+  font-size: 18px;
+  padding: 24px 35px;
+  color: var(--color-navigation-rail);
+  background: var(--gradient-copper-action);
+  box-shadow: var(--shadow-copper-action);
+  transition:
+    filter var(--transition-time),
+    scale var(--transition-time);
+}
+
+@media (any-hover: hover) {
+  .header__actions-btn--openaccount:hover {
+    filter: brightness(1.1);
+  }
+}
+
+.header__actions-btn--openaccount:focus-visible {
+  filter: brightness(1.1);
+}
+
+.header__actions-btn--openaccount:active,
+.header__actions-btn--enter:active {
+  scale: 0.97;
+}
+
+/* @media (width < 1440px) {
+
+} */
+
+@media (width >= 1200px) {
+  .header__left {
+    gap: clamp(20px, -5.625rem + 9.17vw, 42px);
+    margin-right: clamp(45px, -5.625rem + 11.25vw, 72px);
+  }
+
+  .header-nav__list {
+    gap: clamp(35px, -16.563rem + 25vw, 95px);
+  }
+
+  .header__actions {
+    gap: clamp(10px, -2.5rem + 4.17vw, 20px);
+  }
+}
+
+@media (width < 1200px) {
+  .header__left {
+    gap: 18px;
+    margin-right: clamp(20px, -6.282rem + 12.14vw, 45px);
+  }
+
+  .header-nav__list {
+    gap: clamp(20px, -3.269rem + 7.28vw, 35px);
+  }
+
+  .header-nav__link,
+  .header__actions-btn,
+  .lang-switcher__text {
+    font-size: 16px;
+  }
+
+  .header__actions-btn--enter {
+    padding: 16px 22px;
+  }
+
+  .header__actions-btn--openaccount {
+    padding: 19px 25px;
+  }
+}
+
+@media (width <= 992px) {
+  .lang-switcher {
+    display: none;
+  }
+
+  .header-nav {
+    position: fixed;
+    flex-direction: column;
+    transform: translateX(-100%);
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  .header__burger {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-right: 30px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .header__burger-svg {
+    width: 28px;
+    height: 22px;
+  }
+
+  .burger__burger-cross {
+    display: none; /* пока так */
+  }
+
+  .header__actions-btn {
+    font-size: 16px;
+  }
+}
+
+@media (width <= 768px) {
+  .header__burger {
+    margin-right: 20px;
+    width: 35px;
+    height: 35px;
+  }
+
+  /* .lang-switcher__text {
+    font-size: 14px;
+  } */
+
+  .header__actions {
+    gap: clamp(10px, -1.25rem + 5.21vw, 20px);
+  }
+
+  .header__actions-btn--enter {
+    padding: 15px 20px;
+  }
+
+  .header__actions-btn--openaccount {
+    padding: 16px 22px;
+  }
+}
+
+@media (width <= 576px) {
+  .header__container {
+    padding-block-start: clamp(14px, -0.991rem + 7.96vw, 30px);
+    padding-block-end: clamp(12px, -1.349rem + 8.96vw, 30px);
+  }
+
+  .header__burger {
+    margin-left: clamp(0px, 2.328rem + -6.47vw, 13px);
+    margin-right: 21px;
+    width: 16px;
+    height: 16px;
+  }
+
+  .header__logo-img {
+    width: clamp(95px, -1.875rem + 33.33vw, 162px);
+    transform: translateY(0);
+  }
+
+  .header__actions-btn {
+    font-size: clamp(7px, -0.612rem + 4.48vw, 16px);
+  }
+
+  .header__actions-btn--enter {
+    padding: 10px 12px;
+    border-radius: 4px;
+    width: clamp(50px, -1.772rem + 20.9vw, 92px);
+    height: clamp(20px, -2.248rem + 14.93vw, 50px);
+  }
+
+  .header__actions-btn--openaccount {
+    padding: 11px 13px;
+    box-shadow: none;
+    border-radius: 4px;
+    width: clamp(80px, -3.862rem + 37.81vw, 156px);
+    height: clamp(21px, -2.069rem + 14.43vw, 50px);
+  }
+}

@@ -1,0 +1,47 @@
+@font-face {
+  font-family: "Gotham Pro";
+  src:
+    local("GothamPro-Light"),
+    local("GothamPro Light"),
+    local("GothamProLight"),
+    url("../../fonts/GothamPro-Light.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham Pro";
+  src:
+    local("GothamPro-Regular"),
+    local("GothamPro Regular"),
+    local("GothamProRegular"),
+    url("../../fonts/GothamPro-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham Pro";
+  src:
+    local("GothamPro-Medium"),
+    local("GothamPro Medium"),
+    local("GothamProMedium"),
+    url("../../fonts/GothamPro-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Gotham Pro";
+  src:
+    local("GothamPro-Medium"),
+    local("GothamPro Medium"),
+    local("GothamProMedium"),
+    url("../../fonts/GothamPro-Medium.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}

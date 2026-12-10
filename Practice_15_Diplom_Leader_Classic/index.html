@@ -1,0 +1,105 @@
+<!doctype html>
+<html class="page" lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/index.css" />
+    <link
+      rel="shortcut icon"
+      href="./icons/logo-favicon.svg"
+      type="image/x-icon"
+    />
+    <script src="./js/index.js" type="module"></script>
+    <title>Leader Classic</title>
+  </head>
+  <body class="page__body">
+    <header class="header">
+      <div class="container header__container">
+        <button
+          class="header__burger"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="header-nav"
+        >
+          <svg class="header__burger-svg" width="40" height="30">
+            <use
+              class="header__burger-icon"
+              href="./icons/sprite.svg#burger"
+            ></use>
+            <use
+              class="burger__burger-cross"
+              href="./icons/sprite.svg#menu-cross"
+            ></use>
+          </svg>
+        </button>
+        <div class="header__left">
+          <a class="header__logo" href="#">
+            <img
+              class="header__logo-img"
+              src="./icons/lc-logo-header-desktop.svg"
+              width="162"
+              height="66"
+              alt="Логотип Leader Classic"
+            />
+          </a>
+          <div class="lang-switcher">
+            <button class="lang-switcher__btn" type="button">
+              <img
+                class="lang-switcher__img-flag"
+                src="./icons/flag-ru.png"
+                width="23"
+                height="23"
+                alt="Флаг России"
+              />
+              <span class="lang-switcher__text">RU</span>
+              <svg class="lang-switcher__arrow-down" width="22" height="22">
+                <use href="./icons/sprite.svg#arrow-down"></use>
+              </svg>
+            </button>
+            <ul class="lang-switcher__list-lang">
+              <li class="lang-switcher__item">
+                <a class="lang-switcher__link" href="/ru/">RU</a>
+              </li>
+              <li class="lang-switcher__item">
+                <a class="lang-switcher__link" href="/en/">EN</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <nav class="header-nav header-nav--open" id="header-nav">
+          <!-- позже убрать open -->
+          <ul class="header-nav__list">
+            <li class="header-nav__item">
+              <a class="header-nav__link" href="#" data-text="Тарифы">Тарифы</a>
+            </li>
+            <li class="header-nav__item">
+              <a class="header-nav__link" href="#" data-text="Бонус">Бонус</a>
+            </li>
+            <li class="header-nav__item">
+              <a class="header-nav__link" href="#" data-text="Реферальная"
+                >Реферальная</a
+              >
+            </li>
+            <li class="header-nav__item">
+              <a class="header-nav__link" href="#" data-text="Контакты"
+                >Контакты</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <a class="header__actions-btn header__actions-btn--enter" href="#"
+            >Войти</a
+          >
+          <a
+            class="header__actions-btn header__actions-btn--openaccount"
+            href="#"
+            >Открыть счёт</a
+          >
+        </div>
+      </div>
+    </header>
+  </body>
+</html>
