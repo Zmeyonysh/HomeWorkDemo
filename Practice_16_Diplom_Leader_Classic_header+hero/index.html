@@ -1,0 +1,214 @@
+<!doctype html>
+<html class="page" lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/index.css" />
+    <link
+      rel="shortcut icon"
+      href="./icons/logo-favicon.svg"
+      type="image/x-icon"
+    />
+    <script src="./js/index.js" type="module"></script>
+    <title>Leader Classic</title>
+  </head>
+  <body class="page__body">
+    <header class="header">
+      <div class="container header__container">
+        <button
+          class="header__burger"
+          type="button"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="header-nav"
+        >
+          <svg class="header__burger-svg" width="40" height="30">
+            <use
+              class="header__burger-icon"
+              href="./icons/sprite.svg#burger"
+            ></use>
+            <use
+              class="burger__burger-cross"
+              href="./icons/sprite.svg#menu-cross"
+            ></use>
+          </svg>
+        </button>
+        <div class="header__left">
+          <a class="header__logo" href="#">
+            <img
+              class="header__logo-img"
+              src="./icons/lc-logo-header-desktop.svg"
+              width="162"
+              height="66"
+              alt="Логотип Leader Classic"
+            />
+          </a>
+          <div class="lang-switcher">
+            <button class="lang-switcher__btn" type="button">
+              <img
+                class="lang-switcher__img-flag"
+                src="./icons/flag-ru.png"
+                width="23"
+                height="23"
+                alt="Флаг России"
+              />
+              <span class="lang-switcher__text">RU</span>
+              <svg class="lang-switcher__arrow-down" width="22" height="22">
+                <use href="./icons/sprite.svg#arrow-down"></use>
+              </svg>
+            </button>
+            <ul class="lang-switcher__list-lang">
+              <li class="lang-switcher__item">
+                <a class="lang-switcher__link" href="/ru/">RU</a>
+              </li>
+              <li class="lang-switcher__item">
+                <a class="lang-switcher__link" href="/en/">EN</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <nav class="header-nav header-nav--open" id="header-nav">
+          <!-- позже убрать open -->
+          <ul class="header-nav__list">
+            <li class="header-nav__item">
+              <a class="header-nav__link" href="#" data-text="Тарифы">Тарифы</a>
+            </li>
+            <li class="header-nav__item">
+              <a class="header-nav__link" href="#" data-text="Бонус">Бонус</a>
+            </li>
+            <li class="header-nav__item">
+              <a class="header-nav__link" href="#" data-text="Реферальная"
+                >Реферальная</a
+              >
+            </li>
+            <li class="header-nav__item">
+              <a class="header-nav__link" href="#" data-text="Контакты"
+                >Контакты</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="header__actions">
+          <a class="header__actions-btn header__actions-btn--enter" href="#"
+            >Войти</a
+          >
+          <a
+            class="header__actions-btn header__actions-btn--openaccount"
+            href="#"
+            >Открыть счёт</a
+          >
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <section class="hero">
+        <div class="container hero__container">
+          <div class="hero__promo">
+            <img
+              class="hero__promo-gift"
+              src="./images/promo-gift.png"
+              alt=""
+              aria-hidden="true"
+            />
+            <div class="hero__promo-wrapper">
+              <div class="hero__promo-content">
+                <p class="hero__promo-title">
+                  Станьте миллионером с Leader Classic
+                </p>
+                <p class="hero__promo-text">
+                  Откройте счет, инвестируйте в фонды Leader Classic и получите
+                  шанс выиграть один из 100&nbsp;000&nbsp;000 ₽
+                </p>
+              </div>
+              <div class="hero__promo-countdown-wrapper promo__countdown">
+                <div class="promo__countdown-item">
+                  <span class="promo__countdown-value" data-countdown="days"
+                    >27</span
+                  >
+                  <span class="promo__countdown-label">д </span>
+                </div>
+                <div class="promo__countdown-item">
+                  <span class="promo__countdown-value" data-countdown="hours"
+                    >07</span
+                  >
+                  <span class="promo__countdown-label">ч </span>
+                </div>
+                <div class="promo__countdown-item">
+                  <span class="promo__countdown-value" data-countdown="min"
+                    >40</span
+                  >
+                  <span class="promo__countdown-label">м </span>
+                </div>
+                <div class="promo__countdown-item">
+                  <span class="promo__countdown-value" data-countdown="sec"
+                    >49</span
+                  >
+                  <span class="promo__countdown-label">с </span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <picture class="hero__img-wrap">
+            <img
+              class="hero__img"
+              src="./images/Hand-iPhone12Pro.webp"
+              alt="Айфон в деревянной руке"
+            />
+          </picture>
+          <div class="hero__content">
+            <h1 class="hero__content-title">
+              ТОП-5 акций<br>с доходностью до 10-30%<br>уже в 2022 году
+            </h1>
+            <ul class="hero__content-list">
+              <li class="hero__content-item">
+                Открытие брокерского счета за 5 минут без визита в офис
+              </li>
+              <li class="hero__content-item">
+                Доступ к ценным бумагам с любого устройства
+              </li>
+              <li class="hero__content-item">Поддержка в чате 24/7</li>
+            </ul>
+            <div class="hero__actions">
+              <a class="hero__actions-btn-orange orange-btn" href="#"
+                >Скачать ТОП-5 акций</a
+              >
+              <a class="hero__actions-btn-openorder" href="#">Открыть счёт</a>
+            </div>
+            <div class="hero__nowinvest-wrapper">
+              <ul class="hero__nowinvest-list">
+                <li class="hero__nowinvest-item">
+                  <img
+                    src="./images/nowinvest-ava-3.png"
+                    alt=""
+                    width="70"
+                    height="70"
+                  />
+                </li>
+                <li class="hero__nowinvest-item">
+                  <img
+                    src="./images/nowinvest-ava-2.png"
+                    alt=""
+                    width="70"
+                    height="70"
+                  />
+                </li>
+                <li class="hero__nowinvest-item">
+                  <img
+                    src="./images/nowinvest-ava-1.png"
+                    alt=""
+                    width="70"
+                    height="70"
+                  />
+                </li>
+              </ul>
+              <p class="hero__nowinvest-text">
+                Сейчас инвестируют <br />100&nbsp;000+ пользователей
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

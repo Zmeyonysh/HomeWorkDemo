@@ -1,0 +1,195 @@
+.header {
+  width: 100%; /* растягивает шапку на всю ширину окна браузера */
+  background-color: transparent; /* оставляет фон прозрачным, чтобы просвечивал общий градиент страницы */
+}
+
+.header__container {
+  display: flex; /* выстраивает дочерние элементы шапки в одну горизонтальную линию */
+  align-items: center; /* выравнивает все элементы по вертикальному центру */
+  justify-content: space-between; /* распределяет свободное пространство между блоками шапки */
+  gap: 24px; /* задаёт минимальный безопасный зазор между крупными блоками при сужении экрана */
+  min-height: 131px; /* задаёт минимальную высоту шапки, сохраняя «воздух» сверху и снизу */
+}
+
+/* Бургер на десктопе скрыт */
+.header__burger {
+  display: none; /* полностью убирает кнопку бургера из потока и с экрана на широких мониторах */
+}
+
+.header__logo {
+  display: inline-flex; /* убирает лишний строчный отступ снизу у картинки и ровно центрирует её */
+  align-items: center; /* центрирует содержимое логотипа по вертикали */
+  flex-shrink: 0; /* запрещает логотипу сжиматься, если меню начнёт давить при сужении окна */
+  border-radius: 6px; /* скругляет углы ссылки, чтобы рамка фокуса outline повторила эту форму */
+  transition: transform var(--transition-time); /* делает плавным эффект нажатия (scale) */
+}
+
+.header__logo:focus-visible {
+  outline: 2px solid var(--color-copper-base); /* рисует фирменную рамку при навигации с клавиатуры (Tab) */
+  outline-offset: 4px; /* отодвигает рамку фокуса от краёв логотипа на 4px */
+}
+
+.header__logo:active {
+  transform: scale(0.98);
+}
+
+/* .header__lang {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+} */
+
+/* Переключатель языка */
+.lang-switcher {
+  position: relative; /* создаёт точку отсчёта (якорь) для выпадающего списка с position: absolute */
+  flex-shrink: 0; /* запрещает кнопке языка сплющиваться при нехватке места */
+}
+
+.lang-switcher__btn {
+  display: inline-flex; /* выстраивает флаг, текст RU и стрелку в одну линию по содержимому */
+  align-items: center; /* выравнивает флаг, текст и стрелку по вертикальному центру */
+  gap: 6px; /* задаёт расстояние 6px между флагом, текстом и стрелкой */
+  padding: 8px 12px; /* задаёт внутренние отступы кнопки (8px сверху/снизу, 12px слева/справа) */
+  border-radius: 8px; /* скругляет углы кнопки выбора языка */
+  background-color: #ffffff0f; /* задаёт полупрозрачный светлый фон поверх тёмной шапки */
+  border: 1px solid #ffffff1a; /* рисует тонкую полупрозрачную рамку */
+  font-family: var(--font-family); /* подключает основной шрифт Gotham Pro */
+  font-weight: 400; /* задаёт обычное начертание шрифта (Regular) */
+  font-size: 16px;
+  color: var(
+    --color-text-primary
+  ); /* задаёт белый цвет текста и стрелки (через currentColor) */
+  transition:
+    border-color var(--transition-time),
+    /* плавно меняет цвет рамки при наведении */ background-color
+      var(--transition-time); /* плавно меняет прозрачность фона при наведении */
+}
+
+@media (any-hover: hover) {
+  /* применяет hover только на устройствах с мышкой (исключает залипание на телефонах) */
+  .lang-switcher__btn:hover {
+    border-color: var(
+      --color-copper-base
+    ); /* подсвечивает рамку медным цветом при наведении курсора */
+    background-color: #ffffff1a; /* делает фон кнопки чуть светлее при наведении */
+  }
+}
+
+.lang-switcher__icon {
+  transition: transform var(--transition-time); /* делает поворот стрелочки плавным */
+}
+
+.lang-switcher--open .lang-switcher__icon {
+  transform: rotate(
+    180deg
+  ); /* переворачивает стрелочку вверх, когда список языков открыт */
+}
+
+.lang-switcher__list {
+  position: absolute; /* вырывает выпадающий список из потока, чтобы он не сдвигал шапку вниз */
+  top: calc(100% + 6px); /* ставит список строго под кнопкой с отступом 6px */
+  left: 0; /* выравнивает список по левому краю кнопки */
+  z-index: 20; /* поднимает выпадающий список поверх контента секции Hero */
+  min-width: 100%; /* гарантирует, что ширина списка будет не меньше ширины самой кнопки */
+  padding: 4px; /* задаёт внутренние отступы вокруг пунктов списка */
+  border-radius: 8px; /* скругляет углы выпадающего блока */
+  background-color: var(
+    --color-card-fill
+  ); /* задаёт тёмный непрозрачный фон карточки (#18181c) */
+  border: 1px solid rgba(255, 255, 255, 0.1); /* рисует тонкую обводку вокруг списка */
+  opacity: 0; /* делает закрытый список полностью прозрачным */
+  visibility: hidden; /* скрывает список от кликов и клавиатурного фокуса Tab в закрытом виде */
+  transform: translateY(
+    -6px
+  ); /* слегка приподнимает закрытый список вверх для эффекта выезда */
+  transition:
+    opacity var(--transition-time),
+    /* плавно проявляет прозрачность при открытии */ visibility
+      var(--transition-time),
+    /* синхронизирует скрытие с анимацией прозрачности */ transform
+      var(--transition-time); /* плавно опускает список на место при открытии */
+}
+
+.lang-switcher__list {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 20;
+  min-width: 100%;
+  padding: 4px;
+  border-radius: 8px;
+  background-color: var(--color-card-fill);
+  border: 1px solid #ffffff1a;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px);
+  transition:
+    opacity var(--transition-time),
+    visibility var(--transition-time),
+    transform var(--transition-time);
+}
+
+.lang-switcher__current {
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 18px;
+  color: var(--color-text-primary);
+}
+
+.lang-switcher__item {
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 18px;
+  color: var(--color-text-primary);
+}
+
+.menu__list {
+  display: flex;
+  align-items: center;
+  gap: 95px;
+  flex-wrap: wrap;
+}
+
+.menu__link {
+  display: inline-block;
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 18px;
+  /* white-space: nowrap;
+  border-radius: 4px;
+  -webkit-tap-highlight-color: transparent; */
+  color: var(--color-text-primary);
+  /* transition:
+    color var(--transition-time),
+    transform var(--transition-time); */
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header__enter-btn {
+  border: 1px solid var(--gradient-copper-action);
+  border-radius: 20px;
+  width: 113px;
+  height: 60px;
+  font-family: var(--second-family);
+  font-weight: 400;
+  font-size: 18px;
+  color: var(--color-text-primary);
+}
+
+.header__open-account-btn {
+  border-radius: 20px;
+  width: 234px;
+  height: 66px;
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 18px;
+  text-align: center;
+  color: var(--color-page-base);
+  box-shadow: var(--shadow-copper-action);
+  background: var(--gradient-copper-action);
+}
