@@ -1,0 +1,113 @@
+.opinion {
+  background-color: var(--color-bg-secondary);
+  padding-block: 150px 162px;
+}
+
+.opinion__container {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+}
+
+.opinion__content {
+  z-index: 2;
+}
+
+.opinion__title {
+  /* max-width: 744px; */
+  margin-bottom: 40px;
+}
+
+.opinion__text-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 670px;
+}
+
+.opinion__text {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 140%;
+  color: var(--color-text-secondary);
+}
+
+.opinion__img-wrap {
+  position: absolute;
+  bottom: -162px;
+  right: -40px;
+  width: 52%;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.opinion__img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (width <= 1290px) {
+    .opinion {
+        padding-block: 
+        /*max-width 1290px - min-width 768px */
+            clamp(60px, calc(-72.414px + 17.241vw), 150px)
+            clamp(70px, calc(-65.356px + 17.625vw), 162px);
+    }
+
+    /*max-width 1290px - min-width 768px */
+    .opinion__content {
+    margin-inline: clamp(0px, 10.812rem + -13.41vw, 70px);
+    }
+
+    .opinion__text-wrap {
+    max-width: 100%;
+    }
+    .opinion__title {
+        /*max-width 1290px - min-width 768px */
+        font-size: clamp(26px, calc(2.46px + 3.065vw), 42px);
+    }
+
+    .opinion__text {
+        /*max-width 1290px - min-width 768px */
+        min-width: 627px;
+        color: var(--color-black);
+        font-weight: 300;
+        font-size: clamp(12px, calc(-1.241px + 1.724vw), 21px);
+    }
+
+    .opinion__img-wrap {
+        display: none;
+    }
+}    
+
+@media (width <= 767px) {
+    .opinion {
+        padding-block: 
+        /*max-width 767px - min-width 390px */
+            clamp(46px, calc(31.517px + 3.714vw), 60px)
+            clamp(46px, calc(21.172px + 6.366vw), 70px);
+    }
+
+        .opinion__content {
+            margin-inline: clamp(5px, calc(-62.241px + 17.241vw), 70px);
+    }
+
+        .opinion__title {
+        /*max-width 767px - min-width 390px */
+        font-size: clamp(20px, calc(13.793px + 1.592vw), 26px);
+    }
+
+    .opinion__title {
+        /*max-width 1290px - min-width 768px */
+        font-size: clamp(20px, calc(13.793px + 1.592vw), 26px);
+    }
+
+    .opinion__text {
+        /*max-width 1290px - min-width 768px */
+        min-width: 100%;
+
+    }
+
+}

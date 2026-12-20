@@ -1,0 +1,382 @@
+<!doctype html>
+<html class="page" lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/index.css" />
+    <link
+      rel="shortcut icon"
+      href="./icons/dyson-favicon.png"
+      type="image/x-icon"
+    />
+    <script src="./js/index.js" type="module"></script>
+    <title>Фены Dyson</title>
+  </head>
+  <body class="page__body">
+    <header class="header">
+      <div class="container header__container">
+        <button
+          class="burger header__burger-basket"
+          type="button"
+          title="Открыть меню"
+          aria-label="Открыть меню"
+          aria-expanded="false"
+          aria-controls="header-menu"
+        >
+          <svg class="burger__icon" width="50" height="50" aria-hidden="true">
+            <use href="./icons/sprite.svg#burger-menu"></use>
+          </svg>
+        </button>
+        <a class="logo header__logo" href="#" aria-label="Dyson — на главную">
+          <svg class="logo__icon" width="158" height="60" aria-hidden="true">
+            <use href="./icons/sprite.svg#logo-dyson-header-footer"></use>
+          </svg>
+        </a>
+        <nav
+          class="menu header__menu"
+          id="header-menu"
+          aria-label="Главное меню"
+        >
+          <ul class="menu__list">
+            <li class="menu__item">
+              <a class="menu__link" href="#about_us">О нас</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="#delivery_and_payment"
+                >Доставка и оплата</a
+              >
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="#product_registration"
+                >Регистрация продукта</a
+              >
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="#service">Сервис</a>
+            </li>
+            <li class="menu__item">
+              <a class="menu__link" href="#certificates_and_licenses"
+                >Сертификаты и лицензии</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <button
+          class="basket header__burger-basket"
+          type="button"
+          title="Корзина"
+          aria-label="Открыть корзину"
+        >
+          <svg class="basket__icon" width="48" height="48" aria-hidden="true">
+            <use href="./icons/sprite.svg#open-basket_button"></use>
+          </svg>
+          <span class="basket__count-order" aria-hidden="true">1</span>
+        </button>
+        <!-- <div class="header__controls">
+          <a class="header__order" href="#">Сделать заказ</a>
+          <div class="header__actions">
+            <button class="header__actions-button" type="button" title="Поиск по сайту" aria-label="Поиск по сайту">
+              <svg width="24" height="24">
+                <use
+                  class="header__actions-icon"
+                  href="./icons/sprite.svg#search">
+                </use>
+              </svg>
+            </button>
+            <button class="header__actions-button" type="button" title="Открыть корзину" aria-label="Открыть корзину">
+              <svg width="24" height="24">
+                <use
+                  class="header__actions-icon"
+                  href="./icons/sprite.svg#cart">
+                </use>
+              </svg>
+            </button>
+            <button class="header__burger burger" type="button" title="Открыть меню" aria-label="Открыть меню" aria-expanded="false" aria-controls="header__menu">
+              <svg width="24" height="24">
+                  <use
+                  class="burger__icon-menu"
+                  href="./icons/sprite.svg#menu-burger">
+                </use>
+                <use
+                  class="burger__icon-cross"
+                  href="./icons/sprite.svg#menu-cross">
+                </use>
+              </svg>
+            </button>
+          </div> -->
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="hero">
+        <div class="container hero__container">
+          <div class="hero__content">
+            <h1 class="hero__title">
+              Уникальные технологии для ухода за волосами
+            </h1>
+            <p class="hero__text">
+              Идеальная укладка для всех типов волос вместе с Dyson
+            </p>
+            <a class="hero__link" href="#catalog">Подробнее</a>
+          </div>
+          <picture class="hero__img-wrap">
+            <source
+              media="(max-width: 576px)"
+              srcset="./img/dyson-girl-mobile.webp"
+            />
+            <source
+              media="(max-width: 768px)"
+              srcset="./img/dyson-girl-tablet.webp"
+            />
+            <img
+              class="hero__img"
+              src="./img/dyson-girl.webp"
+              alt="Девушка с феном Dyson в руках"
+            />
+          </picture>
+        </div>
+      </section>
+      <section class="products ">
+        <div class="container products__container">
+          <div class="products__grid">
+            <article class="products__product-card">
+              <a class="products__product-link" href="#">
+                <picture class="products__product-img-wrap">
+                  <source srcset="./img/products-img/products-img-1-5.webp">
+                  <img class="products__product-img" src="./img/products-img/products-img-1-5.png" loading="lazy" alt="Красивая девушка в профиль со стайлером Dyson в руке" width="325" height="325">
+                </picture>
+                <div class="products__product-content">
+                  <h3 class="products__product-title">Акции</h3>
+                  <div class="products__product-half-wrap">
+                    <p class="products__product-descrip">Подробнее</p>
+                    <svg width="28" height="25">
+                      <use class="products__product-icon" href="./icons/sprite.svg#right-arrow"></use>
+                    </svg>
+                  </div>
+                </div>
+              </a>
+            </article>
+            <article class="products__product-card">
+              <a class="products__product-link" href="#">
+                <picture class="products__product-img-wrap">
+                  <source srcset="./img/products-img/products-img-2-6.webp">
+                  <img class="products__product-img" src="./img/products-img/products-img-2-6.png" loading="lazy" alt="Красивая девушка в профиль со стайлером Dyson в руке" width="325" height="325">
+                </picture>
+                <div class="products__product-content">
+                  <h3 class="products__product-title">Фены</h3>
+                  <div class="products__product-half-wrap">
+                    <p class="products__product-descrip">Подробнее</p>
+                    <svg width="28" height="25">
+                      <use class="products__product-icon" href="./icons/sprite.svg#right-arrow"></use>
+                    </svg>
+                  </div>
+                </div>
+              </a>
+            </article>
+            <article class="products__product-card">
+              <a class="products__product-link" href="#">
+                <picture class="products__product-img-wrap">
+                  <source srcset="./img/products-img/products-img-3-7.webp">
+                  <img class="products__product-img" src="./img/products-img/products-img-3-7.png" loading="lazy" alt="Красивая девушка в профиль со стайлером Dyson в руке" width="325" height="325">
+                </picture>
+                <div class="products__product-content">
+                  <h3 class="products__product-title">Стайлеры</h3>
+                    <div class="products__product-half-wrap">
+                      <p class="products__product-descrip">Подробнее</p>
+                      <svg width="28" height="25">
+                        <use class="products__product-icon" href="./icons/sprite.svg#right-arrow"></use>
+                      </svg>
+                    </div>
+                </div>
+              </a>
+            </article>
+            <article class="products__product-card">
+              <a class="products__product-link" href="#">
+                <picture class="products__product-img-wrap">
+                  <source srcset="./img/products-img/products-img-4-8.webp">
+                  <img class="products__product-img" src="./img/products-img/products-img-4-8.png" loading="lazy" alt="Красивая девушка в профиль со стайлером Dyson в руке" width="325" height="325">
+                </picture>
+                <div class="products__product-content">
+                  <h3 class="products__product-title">Выпрямители</h3>
+                  <div class="products__product-half-wrap">
+                    <p class="products__product-descrip">Подробнее</p>
+                    <svg width="28" height="25">
+                      <use class="products__product-icon" href="./icons/sprite.svg#right-arrow"></use>
+                    </svg>
+                  </div>
+                </div>
+              </a>
+            </article>
+            <article class="products__product-card">
+              <a class="products__product-link" href="#">
+                <picture class="products__product-img-wrap">
+                  <source srcset="./img/products-img/products-img-1-5.webp">
+                  <img class="products__product-img" src="./img/products-img/products-img-1-5.png" loading="lazy" alt="Красивая девушка в профиль со стайлером Dyson в руке" width="325" height="325">
+                </picture>
+                <div class="products__product-content">
+                  <h3 class="products__product-title">Акции</h3>
+                  <div class="products__product-half-wrap">
+                    <p class="products__product-descrip">Подробнее</p>
+                    <svg width="28" height="25">
+                      <use class="products__product-icon" href="./icons/sprite.svg#right-arrow"></use>
+                    </svg>
+                  </div>
+                </div>
+              </a>
+            </article>
+            <article class="products__product-card">
+              <a class="products__product-link" href="#">
+                <picture class="products__product-img-wrap">
+                  <source srcset="./img/products-img/products-img-2-6.webp">
+                  <img class="products__product-img" src="./img/products-img/products-img-2-6.png" loading="lazy" alt="Красивая девушка в профиль со стайлером Dyson в руке" width="325" height="325">
+                </picture>
+                <div class="products__product-content">
+                  <h3 class="products__product-title">Фены</h3>
+                  <div class="products__product-half-wrap">
+                    <p class="products__product-descrip">Подробнее</p>
+                    <svg width="28" height="25">
+                      <use class="products__product-icon" href="./icons/sprite.svg#right-arrow"></use>
+                    </svg>
+                  </div>
+                </div>
+              </a>
+            </article>
+            <article class="products__product-card">
+              <a class="products__product-link" href="#">
+                <picture class="products__product-img-wrap">
+                  <source srcset="./img/products-img/products-img-3-7.webp">
+                  <img class="products__product-img" src="./img/products-img/products-img-3-7.png" loading="lazy" alt="Красивая девушка в профиль со стайлером Dyson в руке" width="325" height="325">
+                </picture>
+                <div class="products__product-content">
+                  <h3 class="products__product-title">Стайлеры</h3>
+                    <div class="products__product-half-wrap">
+                      <p class="products__product-descrip">Подробнее</p>
+                      <svg width="28" height="25">
+                        <use class="products__product-icon" href="./icons/sprite.svg#right-arrow"></use>
+                      </svg>
+                    </div>
+                </div>
+              </a>
+            </article>
+            <article class="products__product-card">
+              <a class="products__product-link" href="#">
+                <picture class="products__product-img-wrap">
+                  <source srcset="./img/products-img/products-img-4-8.webp">
+                  <img class="products__product-img" src="./img/products-img/products-img-4-8.png" loading="lazy" alt="Красивая девушка в профиль со стайлером Dyson в руке" width="325" height="325">
+                </picture>
+                <div class="products__product-content">
+                  <h3 class="products__product-title">Выпрямители</h3>
+                  <div class="products__product-half-wrap">
+                    <p class="products__product-descrip">Подробнее</p>
+                    <svg width="28" height="25">
+                      <use class="products__product-icon" href="./icons/sprite.svg#right-arrow"></use>
+                    </svg>
+                  </div>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="opinion">
+        <div class="container opinion__container">
+          <div class="opinion__content">
+            <h2 class="opinion__title title-h2">Мнение экспертов о технике Dyson</h2>
+            <div class="opinion__text-wrap">
+              <p class="opinion__text">Сегодня многие стилисты и салоны красоты в своей работе используют технику от Dyson.</p>
+              <p class="opinion__text">Несмотря на высокую стоимость, техника Dyson помогает экономить. Мастера тратят меньше времени на сушку и укладку волос, благодаря чему успевают обслужить большее количество клиентов. Также устройства  от Dyson потребляют значительно меньше электроэнергии, не теряя свою мощность.</p>
+              <p class="opinion__text">Фены Dyson универсальны. Они подходят для сушки разных типов волос. Насадки из комплекта помогают создавать укладки на любой вкус. Функциональность девайсов впечатляет не меньше, чем их уникальный дизайн.</p>
+              <p class="opinion__text">Ведущие стилисты отмечают, что техника Dyson для ухода за волосами идеально подходят для длительной работы за счет своей эргономичности. А за счет бесшумности инновационного мотора использование устройств стало максимально комфортным.</p>
+            </div>
+          </div>
+          <picture class="opinion__img-wrap">
+            <source
+              media="(min-width: 769px)"
+              srcset="./img/opinion-girl-img.webp"
+              type="image/webp"
+            />
+            <img
+              class="opinion__img"
+              src="./img/opinion-girl-img.jpg"
+              alt="Девушка сушит волосы феном Dyson"
+            />
+          </picture>
+        </div>
+      </section>
+      <section class="advantages">
+        <div class="container advantages__container">
+          <div class="advantages__content">
+            <h2 class="advantages__title title-h2">Почему выбирают нас</h2>
+            <div class="advantages__grid">
+              <article class="advantages__card">
+                <svg class="advantages__icon-wrap" width="110" height="110" viewBox="0 0 110 110" aria-hidden="true">
+                  <use class="advantages__card-icon" href="./icons/sprite-advantage.svg#wide-assortment"></use>
+                </svg>
+                <div class="advantages__card-text-wrap">
+                  <h3 class="advantages__card-title">Широкий ассортимент</h3>
+                  <p class="advantages__card-text">Большой выбор техники<br/>и аксессуаров</p>
+                </div>
+              </article>
+              <article class="advantages__card">
+                <svg class="advantages__icon-wrap" width="110" height="110" viewBox="0 0 110 110" aria-hidden="true">
+                  <use class="advantages__card-icon" href="./icons/sprite-advantage.svg#fast-delivery"></use>
+                </svg>
+                <div class="advantages__card-text-wrap">
+                  <h3 class="advantages__card-title">Быстрая доставка</h3>
+                  <p class="advantages__card-text">По Москве — 2-3 часа;<br>По России — 2-4 дня</p>
+                </div>
+              </article>
+              <article class="advantages__card">
+                <svg class="advantages__icon-wrap" width="110" height="110" viewBox="0 0 110 110" aria-hidden="true">
+                  <use class="advantages__card-icon" href="./icons/sprite-advantage.svg#special-offer"></use>
+                </svg>
+                <div class="advantages__card-text-wrap">
+                  <h3 class="advantages__card-title">Специальное предложение</h3>
+                  <p class="advantages__card-text">Только для клиентов <br/> нашего сайта</p>
+                </div>
+              </article>
+              <article class="advantages__card">
+                <svg class="advantages__icon-wrap" width="110" height="110" viewBox="0 0 110 110" aria-hidden="true">
+                  <use class="advantages__card-icon" href="./icons/sprite-advantage.svg#guarantee"></use>
+                </svg>
+                <div class="advantages__card-text-wrap">
+                  <h3 class="advantages__card-title">Гарантия производителя</h3>
+                  <p class="advantages__card-text">Гарантия 2 года<br/>на устройства и аксессуары</p>
+                </div>
+              </article>
+              <article class="advantages__card">
+                <svg class="advantages__icon-wrap" width="110" height="110" viewBox="0 0 110 110" aria-hidden="true">
+                  <use class="advantages__card-icon" href="./icons/sprite-advantage.svg#secure-payment"></use>
+                </svg>
+                <div class="advantages__card-text-wrap">
+                  <h3 class="advantages__card-title">Безопасная оплата</h3>
+                  <p class="advantages__card-text">Оплата после получения товара</p>
+                </div>
+              </article>
+              <article class="advantages__card">
+                <svg class="advantages__icon-wrap" width="110" height="110" viewBox="0 0 110 110" aria-hidden="true">
+                  <use class="advantages__card-icon" href="./icons/sprite-advantage.svg#consultation"></use>
+                </svg>
+                <div class="advantages__card-text-wrap">
+                  <h3 class="advantages__card-title">Бесплатная консультация</h3>
+                  <p class="advantages__card-text">В любом удобном для вас<br/> формате, 7 дней в неделю</p>
+                </div>
+              </article>              
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- проверка шрифтов -->
+    <!-- <p class="opensanslight">OpenSans Light font-weight: 300;</p>
+    <p class="opensans-regular">OpenSans-Regular font-weight: 400;</p>
+    <p class="opensans-medium">OpenSans-Medium font-weight: 500;</p>
+    <p class="opensans-semibold">OpenSans-SemiBold font-weight: 600;</p>
+    <p class="opensans-bold">OpenSans-Bold font-weight: 700;</p>
+    <p class="namu-pro">Ура, заработало!!! NAMU-Pro font-weight: 900;</p>
+    <p class="namu-pro">Dyson Supersonic</p>
+    <p class="namu_1850">NAMU 1850 font-weight: 400;</p>
+    <p class="namu_1850">Dyson Supersonic</p> -->
+  </body>
+</html>
